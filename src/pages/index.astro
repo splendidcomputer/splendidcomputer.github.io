@@ -1,0 +1,27 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Navbar from "../components/Navbar";
+import Hero from "../components/Hero";
+import About from "../components/About";
+import Experience from "../components/Experience";
+import Publications from "../components/Publications";
+import Skills from "../components/Skills";
+import Contact from "../components/Contact";
+import Footer from "../components/Footer";
+import "../index.css";
+---
+
+<Layout>
+  <div style="background: #0d1117; min-height: 100vh;">
+    <Navbar client:load />
+    <main>
+      <Hero client:load />
+      <About client:visible />
+      <Experience client:visible />
+      <Publications client:visible />
+      <Skills client:visible />
+      <Contact client:visible />
+    </main>
+    <Footer client:visible />
+  </div>
+</Layout>
